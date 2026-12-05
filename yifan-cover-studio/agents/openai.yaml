@@ -1,4 +1,0 @@
-interface:
-  display_name: "伊凡 · 切片封面与发布"
-  short_description: "从真实画面、原话和歌词制作多比例封面及双平台发布素材"
-  default_prompt: "使用 $yifan-cover-studio 按伊凡已确认的个人风格处理我提供的作品。"
