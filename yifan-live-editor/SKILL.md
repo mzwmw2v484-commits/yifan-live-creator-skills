@@ -2,13 +2,13 @@
 name: yifan-live-editor
 display_name: 伊凡直播切片
 version: "1.0.1"
-tags: ["大冰小屋"]
+tags: ["大冰的小屋"]
 author: 伊凡
 display_name_zh: 伊凡直播切片
-description_zh: "从连麦和演唱录播制作切片，校准字幕、安排上方动画，并将定稿封面剪进成片。　标签：#大冰小屋#"
+description_zh: "从连麦和演唱录播制作切片，校准字幕、安排上方动画，并将定稿封面剪进成片。　标签：#大冰的小屋#"
 display_name_en: Yifan Live Clip Editor
 description_en: Edit live conversations and musical performances with synchronized captions, animated overlays and cover frames.
-description: 大冰小屋系列。伊凡的自动直播切片。收到“剪今天的小屋录播”“做老师连麦切片”“按我的风格做现场”时使用。覆盖连麦口播、歌手弹唱、歌词字幕、上方动画、定稿封面入片和成片验收，可一次处理两类作品。
+description: 大冰的小屋系列。伊凡的自动直播切片。收到“剪今天的小屋录播”“做老师连麦切片”“按我的风格做现场”时使用。覆盖连麦口播、歌手弹唱、歌词字幕、上方动画、定稿封面入片和成片验收，可一次处理两类作品。
 ---
 
 # 伊凡的自动直播切片
@@ -36,6 +36,6 @@ description: 大冰小屋系列。伊凡的自动直播切片。收到“剪今�
 
 ## 安装与依赖
 
-标签　#大冰小屋#
+标签　#大冰的小屋#
 
 成片检查使用 Python 3、ffmpeg、ffprobe。完整剪辑需预先安装 local-video-editing、live-song-clips、剪映和同系列 yifan-cover-studio。

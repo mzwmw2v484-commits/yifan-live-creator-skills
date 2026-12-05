@@ -2,13 +2,13 @@
 name: yifan-cover-studio
 display_name: 伊凡切片封面与发布
 version: "1.0.2"
-tags: ["大冰小屋"]
+tags: ["大冰的小屋"]
 author: 伊凡
 display_name_zh: 伊凡切片封面与发布
-description_zh: "从现场静帧和实唱歌词制作三种比例的封面，准备标题、简介和相关话题。　标签：#大冰小屋#"
+description_zh: "从现场静帧和实唱歌词制作三种比例的封面，准备标题、简介和相关话题。　标签：#大冰的小屋#"
 display_name_en: Yifan Cover Studio
 description_en: Design portrait and landscape covers and prepare publishing materials for live music clips.
-description: 大冰小屋系列。伊凡的切片封面与双平台发布素材。收到“按我的风格做封面”“歌词放进封面”“做横竖版”“填好发布信息给我看”时使用。可单独处理已有成片，也接收伊凡直播切片的定稿正文。
+description: 大冰的小屋系列。伊凡的切片封面与双平台发布素材。收到“按我的风格做封面”“歌词放进封面”“做横竖版”“填好发布信息给我看”时使用。可单独处理已有成片，也接收伊凡直播切片的定稿正文。
 ---
 
 # 伊凡的切片封面与发布素材
@@ -25,7 +25,7 @@ description: 大冰小屋系列。伊凡的切片封面与双平台发布素材�
 
 ## 安装与依赖
 
-标签　#大冰小屋#
+标签　#大冰的小屋#
 
 三画幅工具使用 Python 3 与 Pillow，已内置示例用字的 OFL 字库，其他字形回退到系统中文字体；也可通过计划的 font 指定字体。视频抽帧需 FFmpeg 与 ffprobe。发布界面自动填写另需 Chrome 和 Node.js。
 
